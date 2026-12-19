@@ -1,6 +1,6 @@
 import database from "../database/db.js";
 
-export async function createProductTable() {
+export async function createProductsTable() {
   try {
     const query = `CREATE TABLE IF NOT EXISTS products (
       id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
