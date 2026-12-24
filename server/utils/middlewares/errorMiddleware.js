@@ -14,7 +14,7 @@ export const errorMiddleware = (err, req, res, next) => {
     err = new ErrorHandler(message, 400);
   }
 
-  if ((err.name = "JsonWebTokenError")) {
+  if ((err.name === "JsonWebTokenError")) {
     const message = "JSON Web Token is invalid, try again";
     err = new ErrorHandler(message, 400);
   }
