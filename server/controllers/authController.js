@@ -31,3 +31,5 @@ export const logout = catchAsyncErrors(async (req, res) => {
     })
     .json(response);
 });
+
+
